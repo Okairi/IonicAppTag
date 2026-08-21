@@ -10,4 +10,5 @@ import { IonApp, IonMenu, IonHeader, IonToolbar, IonContent, IonTitle, IonButton
 })
 export class AppComponent {
   constructor() {}
+  /*  */
 }
