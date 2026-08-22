@@ -7,6 +7,7 @@ import { IonApp, IonMenu, IonHeader, IonToolbar, IonContent, IonTitle, IonButton
   selector: 'app-root',
   templateUrl: 'app.component.html',
   imports: [IonApp, IonMenu, IonHeader, IonToolbar, IonContent, IonTitle, IonButtons, IonMenuButton, RouterOutlet, IonList, IonItem, IonLabel, RouterModule,    IonMenuToggle],
+
 })
 export class AppComponent {
   constructor() {}
